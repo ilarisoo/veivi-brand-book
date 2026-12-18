@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veivi brand book</title>
+<meta name="claude:search" content="A scrolling brand book for Veivi, a Finnish online casino brand. It covers the name, why the brand will sell, the audience, look and voice, the launch timeline, local marketing ideas and open questions to discuss. Dark rounded cards with Veivi green, cartoon campaign art and a lobby screenshot, in the style of a modern web report or marketing brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Figtree:ital,wght@0,400;0,600;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ecebe6,#05070d);--ink:light-dark(#0b0d1a,#eef0f5);--mut:light-dark(#555a68,#9aa3b5);--line:light-dark(#d5d4cc,#1c2232);--card:light-dark(#0b0d1a,#10141f);--cl:#eef0f5;--cm:#a9b1c3;--cline:#232a3d;--g:#62d12f;--gd:light-dark(#2e8f17,#62d12f);--gold:#f3be2f;--sun:#ff8a2b;--tile:light-dark(#fff,#0d111b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.8vw,76px);text-transform:uppercase;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,52px);text-transform:uppercase;letter-spacing:-.01em}
+h3{font-size:20px;line-height:1.15}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--g);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:50}
+@media(min-width:900px){header{position:sticky;top:0}}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:18px}
+.brand img{width:44px;height:44px}
+.brand span{color:var(--mut);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:99px;border:1.5px solid var(--line);font-weight:800;text-decoration:none;background:var(--tile)}
+.btn:hover{border-color:var(--g)}
+nav{display:flex;gap:6px;padding-bottom:12px}
+nav a{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:99px;text-decoration:none;font-weight:800;color:var(--mut);transition:background .25s,color .25s}
+nav a small{font-weight:600;font-size:13px;opacity:.7}
+nav a:hover{color:var(--ink)}
+nav a.on{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible,.car:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+section{padding-block:clamp(28px,4vw,56px)}
+.card{background:var(--card);color:var(--cl);border-radius:clamp(22px,3vw,40px);padding:clamp(24px,5vw,72px);position:relative;overflow:hidden;border:1px solid light-dark(transparent,var(--cline))}
+.card .mut{color:var(--cm)}
+.mut{color:var(--mut)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.pill{border:1.5px solid var(--cline);border-radius:99px;padding:7px 16px;font-weight:800;font-size:14px;color:var(--cl)}
+.pill.g{background:var(--g);border-color:var(--g);color:#0b0d1a}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(16px,3vw,40px);align-items:center}
+.head>img{width:clamp(84px,15vw,200px);animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-4deg)}}
+.lead{font-size:clamp(17px,1.6vw,21px);max-width:62ch;margin-top:22px}
+.kick{display:flex;align-items:center;gap:14px;font-weight:800;color:var(--gd);margin-bottom:16px}
+.card .kick{color:var(--g)}
+.kick::before{content:"";width:40px;height:3px;background:currentColor;border-radius:2px}
+.hero-art{margin-top:clamp(24px,4vw,44px);border-radius:24px;overflow:hidden;aspect-ratio:1800/764}
+.hero-art img{width:100%;height:116%;object-fit:cover;margin-top:-4%}
+.verdict{margin-top:clamp(28px,4vw,48px);padding-top:clamp(24px,3vw,36px);border-top:1px solid var(--cline);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.verdict p.big{font-size:clamp(21px,2.4vw,30px);font-weight:800;line-height:1.3}
+.draft{border:1.5px dashed var(--gold);color:var(--gold);border-radius:16px;padding:14px 18px;font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:clamp(24px,4vw,44px);border-radius:20px;overflow:hidden}
+.fig{background:#151928;padding:20px}
+.fig b{display:block;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(26px,3.4vw,44px);line-height:1;color:var(--g)}
+.fig span{display:block;margin-top:8px;color:var(--cm);font-weight:600}
+@media(max-width:760px){.verdict{grid-template-columns:1fr}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.name{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.word{font-family:"Archivo Black",sans-serif;font-size:clamp(72px,13vw,170px);line-height:.9;letter-spacing:-.02em}
+.word i{font-style:normal;color:var(--gd)}
+.ipa{font-size:20px;color:var(--mut);margin:10px 0 24px}
+.defs{display:grid;gap:14px}
+.def{background:var(--tile);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.def b{font-weight:800}
+.def em{color:var(--mut)}
+.crankbox{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1400/594;background:#0b0d1a}
+.crankbox img{width:100%;height:100%;object-fit:cover}
+.crank{position:absolute;right:3%;top:6%;width:clamp(84px,14vw,150px);filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+@media(max-width:760px){.name{grid-template-columns:1fr}}
+.why3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.why3 div{background:var(--tile);border:1px solid var(--line);border-radius:18px;padding:16px 18px;font-weight:600}
+.why3 b{display:block;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:22px;color:var(--gd)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(24px,4vw,44px)}
+.pt{background:#151928;border:1px solid var(--cline);border-radius:22px;padding:24px}
+.pt:hover{translate:0 -4px;border-color:var(--g)}
+.pt h3{color:#fff;margin-bottom:10px}
+.pt p{color:var(--cm)}
+.ico{width:44px;height:44px;border-radius:14px;background:var(--g);display:grid;place-items:center;margin-bottom:18px}
+.ico svg{width:24px;height:24px;stroke:#0b0d1a;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid,.why3{grid-template-columns:1fr}}
+.aud{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;margin-top:28px}
+.age{background:var(--tile);border:1px solid var(--line);border-radius:22px;padding:24px}
+.scale{position:relative;height:64px;border-radius:14px;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px calc(100%/6));margin:18px 0 8px}
+.band-age{position:absolute;top:0;bottom:0;left:calc(5/60*100%);width:0;background:var(--g);border-radius:14px;display:grid;place-items:center;font-family:"Archivo Black",sans-serif;color:#0b0d1a;font-size:22px;transition:width 1.4s cubic-bezier(.2,.8,.2,1);overflow:hidden;white-space:nowrap}
+.band-age.full{width:calc(35/60*100%)}
+.ticks{display:flex;justify-content:space-between;color:var(--mut);font-size:14px;font-weight:600}
+.moments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.mo{background:var(--tile);border:1px solid var(--line);border-radius:18px;padding:18px}
+.mo b{display:block;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:26px}
+.mo span{color:var(--mut);font-weight:600}.mo .camp{margin:12px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:14px;line-height:1.45;font-weight:600}.mo .camp strong{display:block;color:var(--gd);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.tone{font-size:clamp(22px,2.6vw,32px);font-weight:800;line-height:1.25}
+.places{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.places span{border-radius:99px;padding:8px 16px;background:var(--ink);color:var(--bg);font-weight:800}
+@media(max-width:760px){.aud{grid-template-columns:1fr}.moments{grid-template-columns:1fr}}
+.look{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(24px,4vw,44px)}
+.frame{border-radius:20px;overflow:hidden;border:1px solid var(--cline);background:#070710;align-self:start}
+.frame .chrome{display:flex;gap:6px;padding:12px 14px;background:#151928}
+.frame .chrome i{width:11px;height:11px;border-radius:50%;background:#2b3247}
+.frame .chrome i:first-child{background:var(--sun)}.frame .chrome i:nth-child(2){background:var(--gold)}.frame .chrome i:nth-child(3){background:var(--g)}
+.frame img{width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:50% 0;animation:pan 16s ease-in-out infinite alternate}
+@keyframes pan{0%,12%{object-position:50% 0}88%,100%{object-position:50% 100%}}
+.sw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.sw div{border-radius:16px;padding:58px 12px 12px;font-weight:800;font-size:14px;border:1px solid var(--cline)}
+.sw div span{display:block;font-weight:600;opacity:.75}
+.type{display:grid;gap:10px;margin-top:22px}
+.type div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid var(--cline);padding-bottom:10px}
+.type b{font-size:clamp(22px,2.8vw,34px);line-height:1.1}
+.type span{color:var(--cm);font-size:14px;text-align:end}
+@media(max-width:860px){.look{grid-template-columns:1fr}}
+@media(max-width:480px){.sw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:clamp(28px,4vw,44px);padding-bottom:4px;border-radius:20px}
+.car::-webkit-scrollbar{display:none}
+.car figure{flex:0 0 min(78%,560px);margin:0;scroll-snap-align:start;border-radius:20px;overflow:hidden;background:#151928}
+.car figcaption{padding:12px 16px;font-weight:600;color:var(--cm)}
+.car figcaption b{color:#fff}
+.carnav{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
+.carnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--cline);background:#151928;color:#fff;font:800 20px Figtree,sans-serif;cursor:pointer}
+.carnav button:hover{border-color:var(--g)}
+.voice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(20px,3vw,32px)}
+.vo{border-radius:20px;overflow:hidden;border:1px solid var(--cline)}
+.vo p{padding:16px 18px}
+.vo .y{background:#151928}
+.vo .y b{color:var(--g)}
+.vo .n s{color:var(--cm);text-decoration-color:var(--sun);text-decoration-thickness:2px}
+.vo small{display:block;color:var(--cm);font-size:14px;margin-top:4px}
+.vo .n b{color:var(--sun)}
+@media(max-width:860px){.voice{grid-template-columns:1fr}}
+.own{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:end;margin-top:clamp(28px,4vw,44px);padding:clamp(18px,3vw,30px);border-radius:24px;background:#151928;border:1px solid var(--cline)}
+.own img{grid-column:1/-1;width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:16px}
+.own .k{font-weight:800;color:var(--g);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.own h3{color:#fff;font-size:clamp(22px,2.6vw,30px);margin:6px 0 12px}
+.own p{color:var(--cm)}
+.own p+p{margin-top:10px}
+.own ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.own li{border-left:3px solid var(--g);padding-left:12px;color:var(--cl)}
+.own li b{color:#fff}
+@media(max-width:860px){.own{grid-template-columns:1fr}}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(24px,4vw,44px);position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;background:var(--line);border-radius:2px}
+.tl .fill{position:absolute;left:0;top:27px;height:4px;width:0;background:var(--g);border-radius:2px;transition:width 1.8s cubic-bezier(.2,.8,.2,1)}
+.tl .fill.full{width:100%}
+.st{position:relative}
+.dot{width:58px;height:58px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:"Archivo Black",sans-serif;font-size:15px;position:relative;border:4px solid var(--bg)}
+.st.fi .dot{background:var(--g);color:#0b0d1a}
+.st h3{margin:18px 0 6px;font-size:24px}
+.st .when{font-weight:800;color:var(--mut)}
+.st ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.st li{background:var(--tile);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:600}
+.st li .why{display:block;margin-top:4px;font-size:14px;line-height:1.4;font-weight:500;color:var(--mut)}
+@media(max-width:760px){.tl{grid-template-columns:1fr}.tl::before,.tl .fill{display:none}}
+.split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:clamp(28px,4vw,48px);align-items:center}
+.phase{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:center;margin-top:12px}
+.phase b{font-weight:800}
+.track{background:var(--line);border-radius:10px;height:44px;overflow:hidden}
+.track div{height:100%;width:0;background:var(--ink);color:var(--bg);border-radius:10px;display:flex;align-items:center;padding-left:14px;font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.track div.full{width:var(--w)}
+.phone{display:flex;gap:18px;align-items:center;background:var(--card);color:var(--cl);border-radius:26px;padding:20px}
+.phone img{width:clamp(110px,14vw,150px);border-radius:16px;border:3px solid #232a3d}
+.phone ul{margin:10px 0 0;padding-left:18px;color:var(--cm)}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+@media(max-width:420px){.phone{flex-direction:column;align-items:flex-start}}
+.quote{font-family:"Archivo Black",sans-serif;font-size:clamp(26px,3.8vw,50px);line-height:1.1;max-width:22ch}
+.quote span{color:var(--g)}
+.marq{overflow:hidden;margin:clamp(24px,4vw,44px) calc(-1*clamp(24px,5vw,72px));border-block:1px solid var(--cline);padding:16px 0}
+.marq div{display:flex;gap:42px;width:max-content;animation:mq 28s linear infinite;font-family:"Archivo Black",sans-serif;font-size:clamp(22px,3vw,36px);color:#3a4360}
+.marq div span:nth-child(odd){color:var(--cl)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pil{background:#151928;border-radius:22px;padding:24px;border:1px solid var(--cline)}
+.pil h3{color:#fff;margin:6px 0 10px}
+.pil .n{font-weight:800;color:var(--g)}
+.pil p{color:var(--cm)}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.rules div{border:1.5px dashed var(--cline);border-radius:18px;padding:18px;font-weight:600;color:var(--cl)}
+.rules b{color:var(--gold)}
+@media(max-width:860px){.pillars,.rules{grid-template-columns:1fr}}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(24px,4vw,44px)}
+.idea{background:var(--tile);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.idea:hover{translate:0 -5px;rotate:-.4deg;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.tag{align-self:flex-start;border-radius:99px;padding:5px 12px;font-weight:800;font-size:13px;background:var(--ink);color:var(--bg)}
+.tag.ev{background:var(--g);color:#0b0d1a}.tag.sp{background:var(--gold);color:#0b0d1a}.tag.do{background:var(--sun);color:#0b0d1a}
+.idea h3{font-size:23px}
+.idea .pun{margin-top:auto;font-style:italic;font-weight:600;border-top:1px solid var(--line);padding-top:12px}
+.idea .by{color:var(--mut);font-size:14px;font-weight:600}
+.idea.pic{padding:0;gap:0;overflow:hidden}
+.idea.pic img{display:block;width:100%;aspect-ratio:1000/424;object-fit:cover}
+.idea.pic .txt{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+@media(max-width:900px){.ideas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ideas{grid-template-columns:1fr}}
+.dis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:clamp(24px,4vw,44px)}
+.box{background:#151928;border:1px solid var(--cline);border-radius:24px;padding:clamp(20px,3vw,32px)}
+.box h3{color:#fff;font-size:clamp(22px,2.4vw,30px);margin-bottom:12px}
+.box p{color:var(--cm)}
+.flow{display:grid;gap:8px;margin:20px 0}
+.flow div{display:flex;align-items:center;gap:14px;background:#0b0d1a;border-radius:14px;padding:12px 14px;font-weight:700}
+.flow div i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--g);color:#0b0d1a;display:grid;place-items:center;font-style:normal;font-family:"Archivo Black",sans-serif;font-size:14px}
+.games{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.games span{border:1.5px solid var(--cline);border-radius:99px;padding:6px 14px;font-weight:700;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chips button{min-width:56px;height:56px;padding:0 8px;border-radius:50%;border:3px dashed #3a4360;background:#0b0d1a;color:#fff;font:800 16px Figtree,sans-serif;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.chips button[aria-pressed=true]{background:var(--g);color:#0b0d1a;border-color:#0b0d1a;transform:translateY(-4px) rotate(-8deg)}
+.pot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pot div{background:#0b0d1a;border-radius:14px;padding:14px}
+.pot b{display:block;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(22px,2.6vw,32px);color:#fff}
+.pot div.w b{color:var(--g)}
+.pot span{color:var(--cm);font-size:14px;font-weight:600}
+.open{grid-column:1/-1}
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.qs div{background:#0b0d1a;border-radius:16px;padding:16px;color:var(--cl);font-weight:600}
+.qs b{display:block;color:var(--gold);margin-bottom:4px}.qs .wide{grid-column:1/-1}@media(min-width:861px){.qs .w2{grid-column:span 2}}
+.posts{grid-column:1/-1}
+.feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 14px}
+.feed figure{margin:0;background:#0b0d1a;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.feed img{display:block;width:100%;height:auto;aspect-ratio:4/5}
+.feed figcaption{padding:14px 16px 16px;color:var(--cl);font-weight:600;font-size:15px;line-height:1.4}
+.feed figcaption span{display:block;color:var(--gold);font-weight:800;font-size:13px;margin-bottom:6px}
+@media(max-width:900px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.dis{grid-template-columns:1fr}.qs{grid-template-columns:1fr}}
+@media(max-width:420px){.pot{grid-template-columns:1fr}}
+footer{padding-block:40px 60px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;color:var(--mut);font-weight:600}
+footer img{width:56px}
+.pt,.idea{transition:translate .3s,rotate .3s,box-shadow .3s,border-color .3s}
+.js .rv{opacity:0;transform:translateY(34px) scale(.985);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1),translate .3s,rotate .3s,box-shadow .3s,border-color .3s;transition-delay:var(--d,0s),var(--d,0s),0s,0s,0s,0s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.head>img,.frame img,.marq div{animation:none}.band-age,.track div,.tl .fill,.chips button{transition:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <a class="brand" href="#brand"><img src="img/logo.webp" alt="Veivi logo"> Veivi <span>· Brand book</span></a>
+   <a class="btn" href="https://veivi.com">veivi.com ↗</a>
+  </div>
+  <nav class="scroll" id="nav">
+   <a href="#brand"><small>01</small>Brand</a>
+   <a href="#name"><small>02</small>Name</a>
+   <a href="#why"><small>03</small>Why Veivi</a>
+   <a href="#audience"><small>04</small>Audience</a>
+   <a href="#look"><small>05</small>Look &amp; voice</a>
+   <a href="#launch"><small>06</small>Launch</a>
+   <a href="#marketing"><small>07</small>Marketing</a>
+   <a href="#ideas"><small>08</small>Ideas</a>
+   <a href="#discuss"><small>09</small>To discuss</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+<section id="brand">
+ <div class="card">
+  <div class="pills"><span class="pill g">Brand book</span><span class="pill">B2C casino</span><span class="pill">Rural Finland · men 25–60</span><span class="pill">Blixx Gaming Ltd</span><span class="pill">Draft · December 2026</span></div>
+  <div class="head">
+   <div>
+    <h1>Veivi – the casino that shows up in your village</h1>
+    <p class="lead mut">A Finnish, no-frills casino brand. The look is for everyone, fresh and easy. The talk is aimed at rural Finnish men aged 25–60. Veivi launches in Q1 2027 on the Estonian EMTA licence and goes Finnish-regulated on 1 July 2027.</p>
+   </div>
+   <img src="img/logo.webp" alt="Veivi logo: white chunky wordmark on a green badge">
+  </div>
+  <div class="hero-art"><img id="heroimg" src="img/hero.webp" alt="Veivi campaign art: two workers on a building site at sunset, coins pouring from a green cement mixer into a wheelbarrow"></div>
+  <div class="verdict">
+   <div class="rv"><div class="kick">Bottom line</div><p class="big">Veivi wins with a name people remember, a product that is easy to use, and money spent where the players actually live. Prime-time TV is not part of the plan.</p></div>
+   <p class="draft rv" style="--d:.1s">Working draft. Nothing here is set in stone: every idea and date is open for discussion.</p>
+  </div>
+  <div class="figs rv">
+   <div class="fig"><b>Q1</b><span>2027 · launch on the EMTA licence</span></div>
+   <div class="fig"><b>1.7.</b><span>2027 · Finnish licence</span></div>
+   <div class="fig"><b>25–60</b><span>Core audience, rural men</span></div>
+   <div class="fig"><b>0</b><span>Prime-time TV spots</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="name">
+ <div class="name">
+  <div>
+   <div class="kick rv">The name</div>
+   <div class="word rv">VEI<i>VI</i></div>
+   <p class="ipa rv">Two syllables. Said once, remembered, impossible to misspell.</p>
+   <div class="defs">
+    <div class="def rv"><b>veivi</b> <em>(noun)</em> – a crank. The handle on the old tractor, the well pump, the ice auger and the slot machine lever.</div>
+    <div class="def rv" style="--d:.08s"><b>veivata</b> <em>(verb)</em> – to crank; to wave your arms about. To get something going with your own hands.</div>
+   </div>
+  </div>
+  <div class="rv" style="--d:.1s">
+   <div class="crankbox"><img src="img/lever.webp" alt="Veivi worker in a green cap pulling the lever of a coin machine on a building site">
+    <svg class="crank" viewBox="0 0 200 200" aria-hidden="true">
+     <circle cx="100" cy="100" r="38" fill="#151928" stroke="#62d12f" stroke-width="6"/>
+     <g id="crank"><rect x="92" y="28" width="16" height="78" rx="8" fill="#e9ecf3"/><rect x="92" y="28" width="6" height="78" rx="3" fill="#fff"/><circle cx="100" cy="30" r="22" fill="#62d12f"/><circle cx="94" cy="24" r="7" fill="#b8f08f"/><circle cx="100" cy="100" r="13" fill="#e9ecf3"/></g>
+    </svg>
+   </div>
+   <div class="why3">
+    <div><b>Memorable</b>One word, heard once, stays.</div>
+    <div><b>Rural</b>Sounds like the shed, the farm and the lake.</div>
+    <div><b>Playful</b>Crank the lever, wave to the neighbour.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="why">
+ <div class="card">
+  <div class="kick rv">Why Veivi will sell</div>
+  <h2 class="rv">A brand worth investing in</h2>
+  <div class="grid">
+   <div class="pt rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg></div><h3>The team is the core</h3><p>Agile and quick to adapt. We have already been through a licence change, a brand-name change and an organisation change without losing pace.</p></div>
+   <div class="pt rv" style="--d:.06s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-6h4v6"/></svg></div><h3>With the little guy</h3><p>Not the hotshot from the capital. Working class, no frills, a bit of a redneck tone, on the side of the small town.</p></div>
+   <div class="pt rv" style="--d:.12s"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/></svg></div><h3>Spend wisely, locally</h3><p>We don't blast and exhaust ourselves on prime-time TV. A small budget goes a long way in a small town, and lean, automated operations keep costs down.</p></div>
+   <div class="pt rv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M8 10l3 3 5-5"/></svg></div><h3>Product and UX first</h3><p>Rewards count for less under the Finnish restrictions, and there are no acquisition offers. So the product itself has to win, and win easily.</p></div>
+   <div class="pt rv" style="--d:.06s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M17 1l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3"/></svg></div><h3>A base to start from</h3><p>Cross-sell from the Blixx customer base. Veivi does not start from zero.</p></div>
+   <div class="pt rv" style="--d:.12s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Ready to go</h3><p>Logo, lobby, campaign art, the Finnish lobby and the limits screens are already built with the Putki brand. Retouching them to Veivi does not take much, and the brand can launch on day one.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="audience">
+ <div class="kick rv">Audience</div>
+ <h2 class="rv">Aimed at rural Finnish men, 25–60.</h2>
+ <div class="aud">
+  <div>
+   <div class="age rv">
+    <b>Core age range</b>
+    <div class="scale"><div class="band-age" id="age">25–60</div></div>
+    <div class="ticks"><span>20</span><span>30</span><span>40</span><span>50</span><span>60</span><span>70</span><span>80</span></div>
+   </div>
+   <div class="moments">
+    <div class="mo rv"><b>16:30</b><span>Excitement after work</span><p class="camp"><strong>Campaign idea</strong>Every day at 16:30, everyone gets one free spin. The biggest win from that spin takes €100 cash.</p></div>
+    <div class="mo rv" style="--d:.06s"><b>10:00</b><span>The coffee break</span><p class="camp"><strong>Campaign idea</strong>Every day at 10:00, everyone gets one free spin. The biggest win from that spin takes €100 cash.</p></div>
+    <div class="mo rv" style="--d:.12s"><b>Sat</b><span>A relaxed day off</span></div>
+   </div>
+  </div>
+  <div class="rv" style="--d:.1s">
+   <p class="tone">Working class, no frills, a bit of a redneck tone. Dry, straight talk, the way people talk at the village shop.</p>
+   <div class="places"><span>Local club</span><span>Village shop</span><span>Barber's</span><span>Coffee room</span><span>Lake cabin</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="look">
+ <div class="card">
+  <div class="kick rv">Look &amp; voice</div>
+  <h2 class="rv">Fresh, easy, a little cheeky</h2>
+  <div class="look">
+   <div class="frame rv"><div class="chrome"><i></i><i></i><i></i></div><img src="img/lobby.webp" alt="The Veivi lobby in Finnish: green Talleta button, deposit widget over cartoon campaign art, game rows and the licence footer"></div>
+   <div>
+    <div class="sw rv">
+     <div style="background:#0b0d1a;color:#fff">Night<span>#0B0D1A</span></div>
+     <div style="background:#151928;color:#fff">Panel<span>#151928</span></div>
+     <div style="background:#62d12f;color:#0b0d1a">Veivi green<span>#62D12F</span></div>
+     <div style="background:#2e8f17;color:#fff">Deep green<span>#2E8F17</span></div>
+     <div style="background:#f3be2f;color:#0b0d1a">Gold<span>#F3BE2F</span></div>
+     <div style="background:#ff8a2b;color:#0b0d1a">Sunset<span>#FF8A2B</span></div>
+     <div style="background:#fff;color:#0b0d1a">White<span>#FFFFFF</span></div>
+     <div style="background:linear-gradient(135deg,#ffb03a,#ff7a2b);color:#0b0d1a">Art light<span>Warm sunset</span></div>
+    </div>
+    <div class="type rv">
+     <div><b style="font-family:'Archivo Black',sans-serif;font-style:italic;color:#62d12f">VEIVI</b><span>Logo: chunky cartoon wordmark in a green badge</span></div>
+     <div><b style="font-family:'Archivo Black',sans-serif">Talleta ja pelaa</b><span>Headlines: heavy and short</span></div>
+     <div><b style="font-weight:600">Mehukkaimmat juuri nyt</b><span>UI: clean, rounded sans</span></div>
+    </div>
+    <p class="mut rv" style="margin-top:18px">The characters are a hard-working cartoon crew on building sites, in cabins and by the lake: adult, everyday, always in Veivi green. The lobby is dark, with one green button that tells you what to do.</p>
+   </div>
+  </div>
+  <div class="car" id="car" tabindex="0" aria-label="Campaign art, use arrow keys to browse">
+   <figure><img src="img/promo-talkooveivi.webp" alt="#Talkooveivi campaign art: a work crew in green vests by a lake" loading="lazy"><figcaption><b>#Talkooveivi</b> · the community work day</figcaption></figure>
+   <figure><img src="img/promo-viikon-veivi.webp" alt="Viikon veivi campaign art: a worker lifts a golden trophy" loading="lazy"><figcaption><b>Viikon veivi</b> · the weekly winner</figcaption></figure>
+   <figure><img src="img/promo-kampea-huipulle.webp" alt="Kampea huipulle campaign art: a worker cranks a winch lifting gold" loading="lazy"><figcaption><b>Kampea huipulle</b> · crank to the top</figcaption></figure>
+   <figure><img src="img/promo-hanskat-naulaan.webp" alt="Hanskat naulaan campaign art: a worker hangs her gloves in a cabin" loading="lazy"><figcaption><b>Hanskat naulaan</b> · gloves off, day done</figcaption></figure>
+  </div>
+  <div class="carnav"><button id="prev" type="button" aria-label="Previous campaign">←</button><button id="next" type="button" aria-label="Next campaign">→</button></div>
+  <div class="own rv">
+   <img src="img/hero.webp" alt="The Veivi banner crew: bold ink outlines, comic shading and warm sunset light" loading="lazy">
+   <div>
+    <div class="k">Own the style</div>
+    <h3>A look players already know, signed Veivi</h3>
+    <p>The banner crew is drawn with heavy ink outlines, comic-book shading and characters with attitude. It has a slight resemblance to the overall look of Nolimit City, one of the game providers that has done best in recent years, so it already feels familiar to slot players.</p>
+    <p>If Veivi owns that style, and the logo, the name and the look always appear together, the style itself starts to mean Veivi. People will then link other brands and businesses that use a similar look back to Veivi, which gives free brand awareness and visibility.</p>
+   </div>
+   <ul>
+    <li><b>Same hand everywhere.</b> Banners, promos, social posts, Pasi and emails all use the one comic style.</li>
+    <li><b>Always signed.</b> Every piece carries the VEIVI badge and Veivi green, so the look points to one name.</li>
+    <li><b>Our own crew.</b> The likeness is in the overall feel only. We draw our own characters and scenes and never reuse another studio's characters, logos or game art.</li>
+   </ul>
+  </div>
+  <div class="voice">
+   <div class="vo rv"><p class="y"><b>Say</b><br>“Talleta ja saat 100 ilmaiskierrosta ilman kierrätystä.”<small>Deposit and get 100 free spins, no wagering.</small></p><p class="n"><b>Not</b><br><s>“Koe ennennäkemätön premium-pelielämys!”</s><small>Experience an unparalleled premium gaming experience!</small></p></div>
+   <div class="vo rv" style="--d:.06s"><p class="y"><b>Say</b><br>“Hanskat naulaan. Pelit odottaa.”<small>Gloves on the nail. The games are waiting.</small></p><p class="n"><b>Not</b><br><s>“Unwind in our exclusive VIP lounge.”</s><small>Capital-city gloss that nobody believes.</small></p></div>
+   <div class="vo rv" style="--d:.12s"><p class="y"><b>Say</b><br>“Aseta raja. Ne on sun rahat.”<small>Set a limit. It's your money.</small></p><p class="n"><b>Not</b><br><s>“Don't stop now, your luck is turning!”</s><small>Never push. Responsible play is part of the tone.</small></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="launch">
+ <div class="kick rv">Launch</div>
+ <h2 class="rv">Estonia first, regulated Finland in Q3</h2>
+ <p class="lead mut rv">Rural Finland and Estonia already fit the brand. Many Estonian workers come to Finland, and they share the mindset Veivi speaks to.</p>
+ <div class="tl" id="tl">
+  <div class="fill" id="tlfill"></div>
+  <div class="st rv"><div class="dot">Q1</div><h3>Brand launch</h3><div class="when">Q1 2027 · Estonian EMTA licence</div><ul><li>Launch under Blixx Gaming Ltd</li><li>Cross-sell from the Blixx customer base</li><li>Refer-a-friend</li><li>SEO and PPC<span class="why">The Finnish licence allows no paid articles or link building, so Veivi has to own its name and key search terms before 1 July.</span></li><li>Estonian &amp; Russian versions ready at launch</li><li>Start the social accounts: AI characters, dry humour, memes</li></ul></div>
+  <div class="st rv" style="--d:.1s"><div class="dot">Q2</div><h3>Grow</h3><div class="when">Q2 2027 · still EMTA</div><ul><li>Cross-sell and refer-a-friend keep running</li><li>Product and UX tuned on real play</li><li>Grow the social following before 1 July</li></ul></div>
+  <div class="st fi rv" style="--d:.2s"><div class="dot">Q3</div><h3>Finland regulated</h3><div class="when">1 July 2027 · Finnish licence</div><ul><li>Finnish licence goes live</li><li>Rewards reworked to fit Finnish rules</li><li>Local marketing at full speed</li></ul></div>
+ </div>
+ <div class="split">
+  <div class="rv" id="phases">
+   <b>Cross-sell from Blixx in three phases</b> <span class="mut">(from the original plan)</span>
+   <div class="phase"><b>Reactivate</b><div class="track"><div style="--w:45%">Inactive 120+ days</div></div></div>
+   <div class="phase"><b>Cut costs</b><div class="track"><div style="--w:70%">Affiliate rev-share accounts</div></div></div>
+   <div class="phase"><b>Scale</b><div class="track"><div style="--w:100%">Everyone else in the Blixx database</div></div></div>
+   <p class="mut" style="margin-top:12px">Timing depends on agreements, opt-in status and email reputation.</p>
+  </div>
+  <div class="phone rv" style="--d:.1s"><img src="img/limits.webp" alt="Veivi limits screen with daily, weekly and monthly deposit limits" loading="lazy"><div><b>Player protection built in</b><ul><li>Reality check every 60 minutes</li><li>One click to deposit and loss limits</li><li>Responsible play shown first, not hidden</li></ul></div></div>
+ </div>
+</section>
+
+<section id="marketing">
+ <div class="card">
+  <div class="kick rv">Marketing</div>
+  <p class="quote rv">The big operators buy national airtime. <span>Veivi shows up at the local club, in the village shop and at the barber's.</span> That's where coffee-room talk starts.</p>
+  <div class="marq" aria-hidden="true"><div id="mq"><span>Local club</span><span>Village shop</span><span>Barber's</span><span>Coffee room</span><span>Home game</span><span>Summer event</span><span>Local paper</span><span>Kiosk</span></div></div>
+  <div class="pillars">
+   <div class="pil rv"><span class="n">Creative</span><h3>Creative hands</h3><p>Video, stills, ads and content in Veivi's dry, straight-talking tone.</p></div>
+   <div class="pil rv" style="--d:.06s"><span class="n">Media</span><h3>Media where the players are</h3><p>Performance, regional media and screens in shops and barbers.</p></div>
+   <div class="pil rv" style="--d:.12s"><span class="n">Local</span><h3>Local phenomena</h3><p>Small-town events that turn into talking points and reach the media.</p></div>
+  </div>
+  <div class="rules">
+   <div class="rv"><b>Spend wisely.</b> No national blast. Every euro goes where it gets talked about.</div>
+   <div class="rv" style="--d:.06s"><b>Pick sympathetic partners.</b> Smaller local clubs and events, not the big names.</div>
+   <div class="rv" style="--d:.12s"><b>Let the product sell.</b> With no acquisition offers, a great lobby is the best ad.</div>
+  </div>
+ </div>
+</section>
+
+<section id="ideas">
+ <div class="kick rv">Ideas</div>
+ <h2 class="rv">Local ideas, none of them final</h2>
+ <div class="ideas" id="ideas-grid"></div>
+</section>
+
+<section id="discuss">
+ <div class="card">
+  <div class="kick rv">To discuss</div>
+  <h2 class="rv">Open ideas for the team</h2>
+  <div class="dis">
+   <div class="box rv">
+    <h3>1 vs 1 original games</h3>
+    <p>4 to 10 original games, free to play. To play, you invite a friend. The winner takes social coins to the site, redeemable later for free spins and other prizes. Basically free customer acquisition, and the originals become their own lobby category.</p>
+    <div class="games"><span>Minigolf</span><span>Pool</span><span>Chess</span><span>Poker</span><span>+ more</span></div>
+    <div class="flow">
+     <div><i>1</i>Invite a friend</div>
+     <div><i>2</i>Play 1 vs 1, free</div>
+     <div><i>3</i>Winner gets social coins</div>
+     <div><i>4</i>Redeem for free spins and prizes</div>
+    </div>
+    <p>Easy to build without bets, or through a partner who already has certified 1 vs 1 games.</p>
+   </div>
+   <div class="box rv" style="--d:.08s">
+    <h3>3-player poker sit &amp; go</h3>
+    <p>Three players, one table, heads-up to the end. The winner takes the raffle prize, with a 90% return rate. Levels per player:</p>
+    <div class="chips" id="chips"></div>
+    <div class="pot">
+     <div><b id="p-in">€30</b><span>Paid in by 3 players</span></div>
+     <div class="w"><b id="p-win">€27</b><span>Prize to the winner (90%)</span></div>
+     <div><b id="p-rake">€3</b><span>House, 10%</span></div>
+    </div>
+    <p style="margin-top:16px">Easy to build and implement. Certification can be an issue for the licence, but there are many potential partners to work with.</p>
+   </div>
+   <div class="box posts rv">
+    <h3>AI influencers: what to post now</h3>
+    <p>AI characters, like the banner faces, get their own social accounts and build a following before the Finnish licence. Dry humour, memes and everyday Finnish life, with no Veivi logo and no offers yet. These four example posts come from "Pasi", a made-up character with his own account.</p>
+    <div class="feed">
+     <figure><img src="img/pasi-strategia.webp" width="720" height="900" alt="Pasi in a green cap reads a red book titled Play the opposite of Jarkko, under the line: When you finally found a winning strategy" loading="lazy"><figcaption><span>Betting humour</span>"Finally found a winning strategy." The book: Play the opposite of Jarkko.</figcaption></figure>
+     <figure><img src="img/pasi-sauna.webp" width="720" height="900" alt="Pasi times two old men in a sauna with a stopwatch, under the line: Finnish betting is on another level. Odds 1.85, Jorma leaves the sauna first" loading="lazy"><figcaption><span>Finnish life</span>"Finnish betting is on another level." Odds 1.85 that Jorma leaves the sauna first.</figcaption></figure>
+     <figure><img src="img/pasi-merch.webp" width="720" height="900" alt="Pasi holds up a green PASI cap, under the line: Made my own merch. Because why not. Interested? I'll post you one for 50 euros. DM me" loading="lazy"><figcaption><span>Engagement</span>"Made my own merch. Because why not." A PASI cap for €50, DM him. Builds DMs and followers.</figcaption></figure>
+     <figure><img src="img/pasi-monopoli.webp" width="720" height="900" alt="Pasi sprays champagne in confetti, under the line: The Veikkaus monopoly is ending. Finally I can lose competitively" loading="lazy"><figcaption><span>Licence news</span>"The Veikkaus monopoly is ending." Finally he can lose at market rates.</figcaption></figure>
+    </div>
+    <p class="mut">All four are AI-generated examples, not live accounts.</p>
+   </div>
+   <div class="box open rv">
+    <h3>Still open</h3>
+    <div class="qs">
+     <div><b>Budget</b>A group-level or Veivi's own marketing budget, agreed with Finance.</div>
+     <div><b>Rewards for Finland</b>The level-up model works for the EMTA launch. Rewards need a rethink for the Finnish licence.</div>
+     <div><b>Rules check</b>Check social coins, events and sponsorships against Finnish marketing rules before 1 July.</div>
+     <div><b>Sportsbook</b>Sport is part of everyday life in the countryside: the local team, the Saturday match, the talk over coffee. The sportsbook is part of Veivi.</div>
+     <div class="w2"><b>AI influencers</b>Who runs the accounts, and when do they become Veivi's brand ambassadors? Check how Finnish rules treat them after 1 July.</div>
+     <div class="wide"><b>Layout test · Lens tool by our marketing agency</b>15 men from rural areas outside the capital region liked the dark look and the navigation. The construction site theme and the Veivi brand appealed to the majority. Veivi was a completely new name to all respondents; it was felt to roll off the tongue well in Finnish and to fit the construction site theme. The vast majority found the construction site imagery refreshing and down-to-earth, a welcome change from traditional neon casinos, but a few manual workers aged 40–52 felt that the cartoon characters shovelling gold were childish and came across as a contrived attempt to curry favour with manual workers. Still, all AI participants saw it in a positive light.</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="wrap"><span style="display:flex;align-items:center;gap:12px"><img src="img/logo.webp" alt="">Veivi brand book · working draft · December 2026</span><span>Blixx Gaming Ltd · veivi.com</span></footer>
+
+<script>
+{
+const root=document.documentElement;
+const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ideas=[
+ {t:'Event',c:'ev',h:'The Cranking Championship',p:'Veivaus-SM: who cranks fastest? Heats in small towns, the final at a local club\'s home game. In winter, hand ice augers on the lake.',q:'Local papers love a championship nobody has heard of.',by:'Leena'},
+ {t:'Event',c:'ev',h:'Coin Toss Championships',p:'The Finnish championships of something everybody can do. Entry is free, the glory is local.',q:'Dead serious rules, deadpan commentary.',by:'Sebastian'},
+ {t:'Sponsorship',c:'sp',h:'Veivi backs the second division',p:'Clubs that never get a sponsor get one. Kit, scoreboard, the coffee at the kiosk.',q:'€5,000 means more in Kajaani than €50,000 in Helsinki.',by:'Lasse'},
+ {t:'Event',c:'ev',h:'The Veivi Sauna',p:'A trailer sauna in Veivi green that tours the summer events. The queue is the ad.',q:'Finns queue for a sauna. Nobody queues for a banner.',by:'Sebastian'},
+ {t:'DOOH',c:'do',h:'The village shop screen',p:'The local club\'s next home game on the shop screen, brought to you by Veivi.',q:'Hyperlocal targeting without a single cookie.',by:'Roni'},
+ {t:'PR',c:'',h:'Talkoo day',p:'Veivi and the team fix up a club\'s clubhouse for a day. The local paper takes the photo.',q:'Heartfelt, and it\'s true. That\'s what carries.',by:'',img:'img/promo-talkooveivi.webp'}
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('ideas-grid').innerHTML=ideas.map((d,i)=>{
+ const body=`<span class="tag ${d.c}">${d.t}</span><h3>${esc(d.h)}</h3><p>${esc(d.p)}</p><p class="pun">${esc(d.q)}</p>${d.by?`<span class="by">Idea: ${esc(d.by)}</span>`:''}`;
+ return d.img?`<div class="idea pic rv" style="--d:${(i%3)*.06}s"><img src="${d.img}" alt="#Talkooveivi campaign art: a work crew in green vests by a lake" loading="lazy"><div class="txt">${body}</div></div>`
+ :`<div class="idea rv" style="--d:${(i%3)*.06}s">${body}</div>`}).join('');
+
+const mq=document.getElementById('mq');mq.innerHTML+=mq.innerHTML;
+
+const stakes=[1,3,5,10,20,50,100];
+const chips=document.getElementById('chips');
+chips.innerHTML=stakes.map(s=>`<button type="button" id="chip-${s}" data-s="${s}" aria-pressed="${s===10}">€${s}</button>`).join('');
+const eur=n=>'€'+(Math.round(n*100)/100).toLocaleString('en',{maximumFractionDigits:2});
+const setStake=s=>{for(const b of chips.children)b.setAttribute('aria-pressed',String(+b.dataset.s===s));
+ document.getElementById('p-in').textContent=eur(s*3);document.getElementById('p-win').textContent=eur(s*3*.9);document.getElementById('p-rake').textContent=eur(s*3*.1)};
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setStake(+b.dataset.s)});
+setStake(10);
+
+const car=document.getElementById('car');
+const step=dir=>{const f=car.querySelector('figure');car.scrollBy({left:dir*(f.offsetWidth+14),behavior:motion?'smooth':'auto'})};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+const fire=el=>{
+ if(el.id==='tl')document.getElementById('tlfill').classList.add('full');
+ if(el.classList.contains('age'))document.getElementById('age').classList.add('full');
+ for(const t of el.querySelectorAll('.track div'))t.classList.add('full');
+};
+const targets=document.querySelectorAll('.rv,#tl');
+if('IntersectionObserver' in window&&motion){
+ root.classList.add('js');
+ const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');fire(e.target);io.unobserve(e.target)}},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+ targets.forEach(el=>io.observe(el));
+}else{
+ targets.forEach(fire);
+}
+
+const nav=document.getElementById('nav');
+const links=[...nav.querySelectorAll('a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const i=secs.indexOf(e.target);links.forEach((a,k)=>a.classList.toggle('on',k===i));const a=links[i];if(nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2,behavior:motion?'smooth':'auto'})}},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>spy.observe(s));
+
+const bar=document.getElementById('bar'),crank=document.getElementById('crank'),hero=document.getElementById('heroimg');
+let ticking=false;
+const onScroll=()=>{const y=scrollY,h=root.scrollHeight-innerHeight;
+ bar.style.transform=`scaleX(${h>0?Math.min(y/h,1):0})`;
+ if(motion){crank.setAttribute('transform',`rotate(${(y*.45)%360} 100 100)`);hero.style.transform=`translateY(${Math.min(y*.06,40)}px)`}
+ ticking=false};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+}
+</script>
+</body>
+</html>
